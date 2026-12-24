@@ -23,6 +23,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 
     <!-- Structured Data (NGO / Incorporated Trustees) -->
     <script type="application/ld+json">
@@ -122,14 +123,17 @@
                         <a href="news.html" class="nav-link">News &amp; Insights</a>
                     </li>
                     <li class="nav-item">
+                        <a href="gallery.html" class="nav-link">Gallery</a>
+                    </li>
+                    <li class="nav-item">
                         <a href="contact.html" class="nav-link">Contact</a>
                     </li>
                 </ul>
             </nav>
 
             <div class="nav-actions">
-                <a href="get-involved.html" class="btn btn--primary btn--sm">
-                    Get Involved
+                <a href="webmail/" class="btn btn--primary btn--sm">
+                    Involved
                     <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
                 </a>
                 <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
@@ -213,16 +217,17 @@
                     </li>
                     <li>
                         <div class="mobile-nav-row">
+                            <a href="gallery.html" class="mobile-nav-link">Gallery</a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="mobile-nav-row">
                             <a href="contact.html" class="mobile-nav-link">Contact</a>
                         </div>
                     </li>
                 </ul>
             </div>
             <div class="mobile-drawer__foot">
-                <a href="get-involved.html" class="btn btn--primary" style="width:100%;">
-                    Get Involved
-                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-                </a>
                 <p class="mobile-drawer__meta">179, Igbosere Road, Lagos, Nigeria &middot; info@gigrad.org</p>
             </div>
         </div>
@@ -232,7 +237,7 @@
         <!-- =================================================================
              HERO SECTION — FOUR-SLIDE FULL-WIDTH IMAGE CAROUSEL
              ================================================================= -->
-        <section class="hero" aria-roledescription="carousel" aria-label="GIGRAD Institutional Mandates" data-hero-carousel>
+        <section class="hero" aria-roledescription="carousel" aria-label="GIGRAD Institutional Mandates" data-hero-carousel data-aos="fade-up">
             <div class="sr-only" aria-live="polite" aria-atomic="true" data-hero-live style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);"></div>
 
             <div class="hero__slides">
@@ -301,10 +306,6 @@
                             <h2 class="hero-slide__title">Empowering Communities. Transforming Lives.</h2>
                             <p class="hero-slide__lead">Facilitating collaboration, knowledge exchange and sustainable social development.</p>
                             <div class="hero-slide__actions">
-                                <a href="get-involved.html" class="btn btn--primary" tabindex="-1">
-                                    Get Involved
-                                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-                                </a>
                                 <a href="programmes.html#operational-scope" class="btn btn--outline-light" tabindex="-1">Community Programmes</a>
                             </div>
                         </div>
@@ -326,10 +327,6 @@
                             <h2 class="hero-slide__title">Advancing Rights. Inspiring Lasting Change.</h2>
                             <p class="hero-slide__lead">Advocating dignity, equal opportunities, justice and responsible governance for all.</p>
                             <div class="hero-slide__actions">
-                                <a href="get-involved.html#partner" class="btn btn--primary" tabindex="-1">
-                                    Partner With Us
-                                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-                                </a>
                                 <a href="contact.html" class="btn btn--outline-light" tabindex="-1">Contact Secretariat</a>
                             </div>
                         </div>
@@ -363,17 +360,7 @@
                         </button>
                     </div>
 
-                    <div class="hero__nav-buttons">
-                        <button type="button" class="hero-ctrl-btn" aria-label="Previous slide" data-hero-prev>
-                            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12.5 4.5L7 10l5.5 5.5"/></svg>
-                        </button>
-                        <button type="button" class="hero-ctrl-btn" aria-label="Pause automatic slide playback" aria-pressed="false" data-hero-toggle>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="7" y="5" width="3.5" height="14"/><rect x="13.5" y="5" width="3.5" height="14"/></svg>
-                        </button>
-                        <button type="button" class="hero-ctrl-btn" aria-label="Next slide" data-hero-next>
-                            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7.5 4.5L13 10l-5.5 5.5"/></svg>
-                        </button>
-                    </div>
+
                 </div>
             </div>
         </section>
@@ -381,7 +368,7 @@
         <!-- =================================================================
              B. ABOUT GIGRAD — TWO-COLUMN EDITORIAL INTRODUCTION
              ================================================================= -->
-        <section class="section section--ivory" id="about-gigrad">
+        <section class="section section--ivory" id="about-gigrad" data-reveal data-aos="fade-up">
             <div class="container">
                 <div class="editorial-about" data-reveal>
                     <div>
@@ -417,7 +404,7 @@
                     <div class="editorial-about__body">
                         <span class="eyebrow">About GIGRAD</span>
                         <h2 class="section-heading">Driving Inclusive Development Through Collective Action.</h2>
-                        <p class="lead-text" style="margin-bottom:20px;color:var(--forest-900);font-weight:500;">
+                        <p class="lead-text lead-text--strong lead-text--mb20">
                             Global Initiative on Gender Responsiveness and Development (GIGRAD) is a registered non-governmental, non-profit organisation dedicated to advancing parallel gender participation free from segregation, bias, or marginalisation.
                         </p>
                         <p>
@@ -454,7 +441,7 @@
         <!-- =================================================================
              C. MISSION, VISION AND CORE VALUES
              ================================================================= -->
-        <section class="section" id="mandate">
+        <section class="section" id="mandate" data-reveal data-aos="fade-up">
             <div class="container">
                 <div class="section-intro" data-reveal>
                     <div>
@@ -541,7 +528,7 @@
         <!-- =================================================================
              D. OUR FOCUS AREAS — SIX THEMATIC DOSSIER CARDS
              ================================================================= -->
-        <section class="section section--ivory" id="focus-areas">
+        <section class="section section--ivory" id="focus-areas" data-reveal data-aos="fade-up">
             <div class="container">
                 <div class="section-intro" data-reveal>
                     <div>
@@ -549,7 +536,7 @@
                         <h2 class="section-heading">Our Focus Areas.</h2>
                     </div>
                     <div class="section-intro__meta">
-                        <p class="lead-text" style="margin-bottom:14px;">
+                        <p class="lead-text lead-text--mb14">
                             Six interconnected domains through which GIGRAD advances gender balance, democratic resilience, and human-centred development.
                         </p>
                         <a href="focus-areas.html" class="link-arrow">
@@ -561,7 +548,7 @@
 
                 <div class="focus-dossier-grid">
                     <!-- 1. Gender Equality and Social Inclusion (Wide 6-col feature) -->
-                    <article class="focus-card focus-card--wide" data-reveal>
+                    <article class="focus-card focus-card--wide" data-reveal data-aos="fade-up" data-aos-delay="100">
                         <a href="focus-areas.html#gender-equality" aria-label="Gender Equality and Social Inclusion">
                             <div class="focus-card__media">
                                 <span class="focus-card__index">PILLAR 01</span>
@@ -582,7 +569,7 @@
                     </article>
 
                     <!-- 2. Democratic Governance (Wide 6-col feature) -->
-                    <article class="focus-card focus-card--wide" data-reveal>
+                    <article class="focus-card focus-card--wide" data-reveal data-aos="fade-up" data-aos-delay="200">
                         <a href="focus-areas.html#democratic-governance" aria-label="Democratic Governance">
                             <div class="focus-card__media">
                                 <span class="focus-card__index">PILLAR 02</span>
@@ -603,7 +590,7 @@
                     </article>
 
                     <!-- 3. Human Rights and Civic Participation (4-col) -->
-                    <article class="focus-card" data-reveal>
+                    <article class="focus-card" data-reveal data-aos="fade-up" data-aos-delay="300">
                         <a href="focus-areas.html#human-rights" aria-label="Human Rights and Civic Participation">
                             <div class="focus-card__media">
                                 <span class="focus-card__index">PILLAR 03</span>
@@ -666,26 +653,26 @@
                     </article>
 
                     <!-- 6. Public Policy Advocacy (Full 12-col architectural horizontal dossier on desktop / clean card on mobile) -->
-                    <article class="focus-card" style="grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));" data-reveal>
-                        <a href="focus-areas.html#policy-advocacy" aria-label="Public Policy Advocacy" style="display:block;">
-                            <div class="focus-card__media" style="height:100%;aspect-ratio:16/9;">
-                                <span class="focus-card__index">PILLAR 06</span>
-                                <picture>
-                                    <source type="image/webp" srcset="images/opt/gigrad-gallery-21-sm.webp 800w, images/opt/gigrad-gallery-21-lg.webp 1600w" sizes="(max-width: 960px) 100vw, 50vw">
-                                    <img src="images/gigrad-gallery-21.jpg" alt="Stakeholders collaborating during a GIGRAD public policy and governance forum" loading="lazy" width="800" height="450">
-                                </picture>
-                            </div>
-                        </a>
-                        <div class="focus-card__body" style="justify-content:center;padding:clamp(26px,3.5vw,44px);">
-                            <span class="eyebrow" style="margin-bottom:10px;">Policy &amp; Institutional Reform</span>
-                            <h3 class="focus-card__title" style="font-size:clamp(1.6rem,2.2vw,2rem);"><a href="focus-areas.html#policy-advocacy">Public Policy Advocacy</a></h3>
-                            <p class="focus-card__desc" style="flex:0;margin-bottom:24px;">Facilitating structured dialogue and knowledge exchange among policymakers, electoral commissions, educators, and civil society to advance gender-responsive public administration and inclusive legislation.</p>
-                            <a href="focus-areas.html#policy-advocacy" class="focus-card__foot" style="max-width:260px;">
-                                <span>Examine Policy Mandate</span>
-                                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-                            </a>
-                        </div>
-                    </article>
+<article class="focus-card focus-card--full" data-reveal>
+    <a href="focus-areas.html#policy-advocacy" aria-label="Public Policy Advocacy" class="focus-card__media-link">
+        <div class="focus-card__media focus-card__media--full">
+            <span class="focus-card__index">PILLAR 06</span>
+            <picture>
+                <source type="image/webp" srcset="images/opt/gigrad-gallery-21-sm.webp 800w, images/opt/gigrad-gallery-21-lg.webp 1600w" sizes="(max-width: 960px) 100vw, 50vw">
+                <img src="images/gigrad-gallery-21.jpg" alt="Stakeholders collaborating during a GIGRAD public policy and governance forum" loading="lazy" width="800" height="450">
+            </picture>
+        </div>
+    </a>
+    <div class="focus-card__body focus-card__body--full">
+        <span class="eyebrow eyebrow--tight">Policy &amp; Institutional Reform</span>
+        <h3 class="focus-card__title focus-card__title--full"><a href="focus-areas.html#policy-advocacy">Public Policy Advocacy</a></h3>
+        <p class="focus-card__desc focus-card__desc--full">Facilitating structured dialogue and knowledge exchange among policymakers, electoral commissions, educators, and civil society to advance gender-responsive public administration and inclusive legislation.</p>
+        <a href="focus-areas.html#policy-advocacy" class="focus-card__foot focus-card__foot--full">
+            <span>Examine Policy Mandate</span>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </a>
+    </div>
+</article>
                 </div>
             </div>
         </section>
@@ -693,7 +680,7 @@
         <!-- =================================================================
              E. OUR APPROACH — HOW GIGRAD WORKS
              ================================================================= -->
-        <section class="section section--navy" id="our-approach">
+        <section class="section section--navy" id="our-approach" data-reveal data-aos="fade-up">
             <div class="container">
                 <div class="approach-layout">
                     <div class="approach-intro" data-reveal>
@@ -747,13 +734,13 @@
         <!-- =================================================================
              F. OUR FOUNDERS — INSTITUTIONAL LEADERSHIP
              ================================================================= -->
-        <section class="section section--ivory" id="founders">
+        <section class="section section--ivory" id="founders" data-reveal data-aos="fade-up">
             <div class="container">
                 <div class="founders-layout">
                     <div class="founders-narrative" data-reveal>
                         <span class="eyebrow">Founding Leadership</span>
                         <h2 class="section-heading">Our Founders.</h2>
-                        <p class="lead-text" style="margin-bottom:18px;color:var(--forest-900);font-weight:500;">
+                        <p class="lead-text lead-text--strong lead-text--mb18">
                             Global Initiative on Gender Responsiveness and Development (GIGRAD) was co-founded by Olatunji Azeez and Oguntola Ayobami.
                         </p>
                         <p>
@@ -762,7 +749,7 @@
                         <p>
                             Their founding vision continues to anchor the organisation’s advocacy for parallel gender participation, civic enlightenment, and public enjoyment of the dividends of democracy across all tiers of government.
                         </p>
-                        <div style="margin-top:26px;">
+                        <div class="mt-26">
                             <a href="about.html#founders" class="link-arrow">
                                 <span>View Founding Charter &amp; Governance</span>
                                 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
@@ -814,7 +801,7 @@
         <!-- =================================================================
              G. NEWS AND INSIGHTS — EDITORIAL DISPATCHES
              ================================================================= -->
-        <section class="section" id="news-insights">
+        <section class="section" id="news-insights" data-reveal data-aos="fade-up">
             <div class="container">
                 <div class="section-intro" data-reveal>
                     <div>
@@ -822,7 +809,7 @@
                         <h2 class="section-heading">News &amp; Insights.</h2>
                     </div>
                     <div class="section-intro__meta">
-                        <p class="lead-text" style="margin-bottom:14px;">
+                        <p class="lead-text lead-text--mb14">
                             Reports from GIGRAD’s civic programmes, thematic reflections on gender responsiveness, and perspectives on democratic governance.
                         </p>
                         <a href="news.html" class="link-arrow">
@@ -869,7 +856,7 @@
                                 </picture>
                             </a>
                             <div>
-                                <div class="article-meta" style="margin-bottom:8px;">
+                                <div class="article-meta article-meta--tight">
                                     <span class="article-category">Gender Equality</span>
                                     <span class="article-date">Thematic Discussion</span>
                                 </div>
@@ -892,7 +879,7 @@
                                 </picture>
                             </a>
                             <div>
-                                <div class="article-meta" style="margin-bottom:8px;">
+                                <div class="article-meta article-meta--tight">
                                     <span class="article-category">Governance Insights</span>
                                     <span class="article-date">Policy Perspective</span>
                                 </div>
@@ -907,7 +894,7 @@
                             </div>
                         </article>
 
-                        <article class="brief-item" style="border-bottom:none;padding-bottom:0;">
+                        <article class="brief-item brief-item--borderless">
                             <a href="news.html#girl-child-disability-inclusion" class="brief-item__thumb">
                                 <picture>
                                     <source type="image/webp" srcset="images/opt/gigrad-gallery-11-sm.webp 800w" sizes="120px">
@@ -915,7 +902,7 @@
                                 </picture>
                             </a>
                             <div>
-                                <div class="article-meta" style="margin-bottom:8px;">
+                                <div class="article-meta article-meta--tight">
                                     <span class="article-category">Community Development</span>
                                     <span class="article-date">Advocacy Brief</span>
                                 </div>
@@ -937,20 +924,16 @@
         <!-- =================================================================
              H. PARTNERSHIP AND COLLABORATION
              ================================================================= -->
-        <section class="section section--compact section--ivory" id="partnerships">
+        <section class="section section--compact section--ivory" id="partnerships" data-reveal data-aos="fade-up">
             <div class="container">
                 <div class="partnership-banner" data-reveal>
                     <div>
                         <span class="eyebrow">Institutional Alliances</span>
-                        <h2 class="section-heading" style="font-size:clamp(1.9rem,3vw,2.65rem);">Open to Principled Partnership &amp; Stakeholder Collaboration.</h2>
-                        <p class="lead-text" style="margin-bottom:24px;">
-                            GIGRAD interfaces and collaborates with statutory bodies, educational institutions, development partners, and civil society organisations to co-design civic education, gender-responsiveness training, and inclusive community initiatives.
-                        </p>
-                        <a href="get-involved.html#partner" class="btn btn--navy">
-                            Explore Partnership Opportunities
-                            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-                        </a>
-                    </div>
+                        <h2 class="section-heading section-heading--md">Open to Principled Partnership &amp; Stakeholder Collaboration.</h2>
+                            <p class="lead-text lead-text--mb24">
+                                GIGRAD interfaces and collaborates with statutory bodies, educational institutions, development partners, and civil society organisations to co-design civic education, gender-responsiveness training, and inclusive community initiatives.
+                            </p>
+                        </div>
 
                     <div class="partnership-sectors" aria-label="Collaboration Sectors">
                         <div class="partnership-sector">
@@ -977,7 +960,7 @@
         <!-- =================================================================
              I. GET INVOLVED — FOUR INSTITUTIONAL PATHWAYS
              ================================================================= -->
-        <section class="section" id="get-involved">
+        <section class="section" id="get-involved" data-reveal data-aos="fade-up">
             <div class="container">
                 <div class="section-intro" data-reveal>
                     <div>
@@ -996,10 +979,6 @@
                             <h3 class="involvement-card__title">Volunteer</h3>
                             <p class="involvement-card__text">Contribute your skills in community mobilisation, school civic outreach, research, advocacy communications, or event facilitation.</p>
                         </div>
-                        <a href="get-involved.html#volunteer" class="link-arrow">
-                            <span>Join as a Volunteer</span>
-                            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-                        </a>
                     </article>
 
                     <article class="involvement-card">
@@ -1008,10 +987,6 @@
                             <h3 class="involvement-card__title">Partner with Us</h3>
                             <p class="involvement-card__text">Co-convene symposia, capacity-building workshops, or policy dialogues with GIGRAD across schools, communities, and public forums.</p>
                         </div>
-                        <a href="get-involved.html#partner" class="link-arrow">
-                            <span>Propose a Partnership</span>
-                            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-                        </a>
                     </article>
 
                     <article class="involvement-card">
@@ -1020,10 +995,6 @@
                             <h3 class="involvement-card__title">Support Our Initiatives</h3>
                             <p class="involvement-card__text">Enable educational materials, girl-child advocacy, disability inclusion drives, and out-of-school reduction programmes.</p>
                         </div>
-                        <a href="get-involved.html#support" class="link-arrow">
-                            <span>Support Programmes</span>
-                            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-                        </a>
                     </article>
 
                     <article class="involvement-card">
@@ -1070,7 +1041,6 @@
                         <li><a href="about.html#legal-status">Legal Status</a></li>
                         <li><a href="programmes.html">Our Programmes</a></li>
                         <li><a href="news.html">News &amp; Insights</a></li>
-                        <li><a href="get-involved.html">Get Involved</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
@@ -1091,14 +1061,14 @@
                     <h2 class="footer-heading">Secretariat &amp; Dispatches</h2>
                     <ul class="footer-contact-list">
                         <li><strong>Address:</strong> 179, Igbosere Road, Lagos, Nigeria</li>
-                        <li><strong>Email:</strong> <a href="mailto:info@gigrad.org" style="text-decoration:underline;">info@gigrad.org</a></li>
+                        <li><strong>Email:</strong> <a href="mailto:info@gigrad.org" class="footer-email-link">info@gigrad.org</a></li>
                         <li><strong>Web:</strong> www.gigrad.org</li>
                     </ul>
 
-                    <h3 class="footer-heading" style="margin-bottom:8px;">Institutional Briefings</h3>
-                    <p style="font-size:0.8125rem;color:rgba(248,246,241,0.68);">Receive updates on GIGRAD symposia, advocacy reports, and civic initiatives.</p>
+                    <h3 class="footer-heading footer-heading--tight">Institutional Briefings</h3>
+                    <p class="footer-text-muted">Receive updates on GIGRAD symposia, advocacy reports, and civic initiatives.</p>
                     <form class="newsletter-form" data-newsletter-form novalidate>
-                        <label for="footer-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Email address</label>
+                        <label for="footer-email" class="sr-only">Email address</label>
                         <input type="email" id="footer-email" name="email" placeholder="Enter your email" required>
                         <button type="submit" class="btn btn--primary btn--sm">Subscribe</button>
                     </form>
@@ -1118,5 +1088,15 @@
     </footer>
 
     <script src="js/main.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-out-quad',
+            once: true,
+            offset: 100,
+            disable: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+        });
+    </script>
 </body>
 </html>

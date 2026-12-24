@@ -18,6 +18,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -85,13 +86,14 @@
                         </div>
                     </li>
                     <li class="nav-item"><a href="news.html" class="nav-link">News &amp; Insights</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
                     <li class="nav-item"><a href="contact.html" class="nav-link is-active" aria-current="page">Contact</a></li>
                 </ul>
             </nav>
 
             <div class="nav-actions">
-                <a href="get-involved.html" class="btn btn--primary btn--sm">
-                    Get Involved
+                <a href="webmail/" class="btn btn--primary btn--sm">
+                    Involved
                     <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
                 </a>
                 <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
@@ -120,18 +122,18 @@
                     <li><div class="mobile-nav-row"><a href="focus-areas.html" class="mobile-nav-link">Our Focus Areas</a></div></li>
                     <li><div class="mobile-nav-row"><a href="programmes.html" class="mobile-nav-link">Our Programmes</a></div></li>
                     <li><div class="mobile-nav-row"><a href="news.html" class="mobile-nav-link">News &amp; Insights</a></div></li>
+                    <li><div class="mobile-nav-row"><a href="gallery.html" class="mobile-nav-link">Gallery</a></div></li>
                     <li><div class="mobile-nav-row"><a href="contact.html" class="mobile-nav-link is-active">Contact</a></div></li>
                 </ul>
             </div>
             <div class="mobile-drawer__foot">
-                <a href="get-involved.html" class="btn btn--primary" style="width:100%;">Get Involved</a>
                 <p class="mobile-drawer__meta">179, Igbosere Road, Lagos, Nigeria &middot; info@gigrad.org</p>
             </div>
         </div>
     </div>
 
     <main id="main-content">
-        <section class="page-masthead">
+        <section class="page-masthead" data-aos="fade-down">
             <div class="container page-masthead__inner">
                 <div>
                     <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -153,13 +155,13 @@
             </div>
         </section>
 
-        <section class="section">
+        <section class="section" data-reveal data-aos="fade-up">
             <div class="container">
                 <div class="contact-layout">
                     <div data-reveal>
                         <span class="eyebrow">Verified Credentials</span>
                         <h2 class="section-heading">Office &amp; Correspondence.</h2>
-                        <p class="lead-text" style="margin-bottom:26px;">
+                        <p class="lead-text lead-text--mb26">
                             All formal communications, programme collaboration requests, and media inquiries are handled by the GIGRAD Secretariat in Lagos.
                         </p>
 
@@ -180,15 +182,15 @@
                                 <span class="credential-row__label">Legal Registration</span>
                                 <span class="credential-row__value">
                                     Registered Trustees of Global Initiative on Gender Responsiveness and Development<br>
-                                    <span style="font-size:0.86rem;color:var(--charcoal-600);font-weight:400;">Corporate Affairs Commission of Nigeria (CAMA 1, 1990) &middot; Incorporated May 10, 2017</span>
+                                    <span class="text-sm text-muted">Corporate Affairs Commission of Nigeria (CAMA 1, 1990) &middot; Incorporated May 10, 2017</span>
                                 </span>
                             </div>
                         </div>
                     </div>
 
                     <div class="form-panel" data-reveal>
-                        <h3 style="font-size:1.75rem;margin-bottom:8px;">Send an Inquiry</h3>
-                        <p style="font-size:0.92rem;color:var(--charcoal-600);margin-bottom:24px;">
+                        <h3 class="section-heading section-heading--md section-heading--mb8">Send an Inquiry</h3>
+                        <p class="lead-text text-muted lead-text--mb24">
                             Complete the form below to dispatch an institutional message to GIGRAD. Fields marked with an asterisk are required.
                         </p>
 
@@ -221,8 +223,8 @@
                                 </div>
                             </div>
 
-                            <div style="margin-top:14px;">
-                                <button type="submit" class="btn btn--primary" style="width:100%;">
+                            <div class="mt-14">
+                                <button type="submit" class="btn btn--primary btn--block">
                                     Send Message
                                     <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
                                 </button>
@@ -258,7 +260,6 @@
                         <li><a href="about.html#legal-status">Legal Status</a></li>
                         <li><a href="programmes.html">Our Programmes</a></li>
                         <li><a href="news.html">News &amp; Insights</a></li>
-                        <li><a href="get-involved.html">Get Involved</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
@@ -277,12 +278,12 @@
                     <h2 class="footer-heading">Secretariat &amp; Dispatches</h2>
                     <ul class="footer-contact-list">
                         <li><strong>Address:</strong> 179, Igbosere Road, Lagos, Nigeria</li>
-                        <li><strong>Email:</strong> <a href="mailto:info@gigrad.org" style="text-decoration:underline;">info@gigrad.org</a></li>
+                        <li><strong>Email:</strong> <a href="mailto:info@gigrad.org" class="footer-email-link">info@gigrad.org</a></li>
                         <li><strong>Web:</strong> www.gigrad.org</li>
                     </ul>
-                    <h3 class="footer-heading" style="margin-bottom:8px;">Institutional Briefings</h3>
+                    <h3 class="footer-heading footer-heading--tight">Institutional Briefings</h3>
                     <form class="newsletter-form" data-newsletter-form novalidate>
-                        <label for="contact-footer-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Email address</label>
+                        <label for="contact-footer-email" class="sr-only">Email address</label>
                         <input type="email" id="contact-footer-email" name="email" placeholder="Enter your email" required>
                         <button type="submit" class="btn btn--primary btn--sm">Subscribe</button>
                     </form>
@@ -301,5 +302,15 @@
     </footer>
 
     <script src="js/main.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-out-quad',
+            once: true,
+            offset: 100,
+            disable: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+        });
+    </script>
 </body>
 </html>

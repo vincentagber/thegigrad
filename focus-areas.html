@@ -18,6 +18,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -85,13 +86,14 @@
                         </div>
                     </li>
                     <li class="nav-item"><a href="news.html" class="nav-link">News &amp; Insights</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
                     <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
                 </ul>
             </nav>
 
             <div class="nav-actions">
-                <a href="get-involved.html" class="btn btn--primary btn--sm">
-                    Get Involved
+                <a href="webmail/" class="btn btn--primary btn--sm">
+                    Involved
                     <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
                 </a>
                 <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
@@ -135,18 +137,18 @@
                     </li>
                     <li><div class="mobile-nav-row"><a href="programmes.html" class="mobile-nav-link">Our Programmes</a></div></li>
                     <li><div class="mobile-nav-row"><a href="news.html" class="mobile-nav-link">News &amp; Insights</a></div></li>
+                    <li><div class="mobile-nav-row"><a href="gallery.html" class="mobile-nav-link">Gallery</a></div></li>
                     <li><div class="mobile-nav-row"><a href="contact.html" class="mobile-nav-link">Contact</a></div></li>
                 </ul>
             </div>
             <div class="mobile-drawer__foot">
-                <a href="get-involved.html" class="btn btn--primary" style="width:100%;">Get Involved</a>
                 <p class="mobile-drawer__meta">179, Igbosere Road, Lagos, Nigeria &middot; info@gigrad.org</p>
             </div>
         </div>
     </div>
 
     <main id="main-content">
-        <section class="page-masthead">
+        <section class="page-masthead" data-aos="fade-down">
             <div class="container page-masthead__inner">
                 <div>
                     <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -183,7 +185,7 @@
 
         <div class="container">
             <!-- Pillar 01 -->
-            <section class="dossier-section" id="gender-equality">
+            <section class="dossier-section" id="gender-equality" data-reveal data-aos="fade-up" data-aos-delay="100">
                 <div class="dossier-row" data-reveal>
                     <div class="dossier-row__media">
                         <figure class="editorial-media-frame">
@@ -201,8 +203,8 @@
                     </div>
                     <div>
                         <span class="eyebrow">Pillar 01</span>
-                        <h2 class="section-heading" style="font-size:clamp(1.9rem,3vw,2.6rem);">Gender Equality and Social Inclusion</h2>
-                        <p class="lead-text" style="margin-bottom:16px;">
+                        <h2 class="section-heading">Gender Equality and Social Inclusion</h2>
+                        <p class="lead-text lead-text--mb16">
                             GIGRAD was founded on the principle of parallel gender participation—ensuring women and men contribute equally to civic, social, and economic life without segregation, bias, or stereotyping.
                         </p>
                         <ul class="dossier-list">
@@ -215,7 +217,7 @@
             </section>
 
             <!-- Pillar 02 -->
-            <section class="dossier-section" id="democratic-governance">
+            <section class="dossier-section" id="democratic-governance" data-reveal data-aos="fade-up" data-aos-delay="200">
                 <div class="dossier-row dossier-row--reverse" data-reveal>
                     <div class="dossier-row__media">
                         <figure class="editorial-media-frame">
@@ -233,8 +235,8 @@
                     </div>
                     <div>
                         <span class="eyebrow">Pillar 02</span>
-                        <h2 class="section-heading" style="font-size:clamp(1.9rem,3vw,2.6rem);">Democratic Governance</h2>
-                        <p class="lead-text" style="margin-bottom:16px;">
+                        <h2 class="section-heading">Democratic Governance</h2>
+                        <p class="lead-text lead-text--mb16">
                             Sound governance thrives when citizens understand democratic institutions and expect public officeholders to deliver equitable dividends of democracy across every tier of government.
                         </p>
                         <ul class="dossier-list">
@@ -247,7 +249,7 @@
             </section>
 
             <!-- Pillar 03 -->
-            <section class="dossier-section" id="human-rights">
+            <section class="dossier-section" id="human-rights" data-reveal data-aos="fade-up" data-aos-delay="300">
                 <div class="dossier-row" data-reveal>
                     <div class="dossier-row__media">
                         <figure class="editorial-media-frame">
@@ -265,8 +267,8 @@
                     </div>
                     <div>
                         <span class="eyebrow">Pillar 03</span>
-                        <h2 class="section-heading" style="font-size:clamp(1.9rem,3vw,2.6rem);">Human Rights and Civic Participation</h2>
-                        <p class="lead-text" style="margin-bottom:16px;">
+                        <h2 class="section-heading">Human Rights and Civic Participation</h2>
+                        <p class="lead-text lead-text--mb16">
                             Rooted in fundamental human rights doctrines, GIGRAD enlightens citizens—especially emerging youth voters—on both their constitutional protections and their civic responsibilities.
                         </p>
                         <ul class="dossier-list">
@@ -279,7 +281,7 @@
             </section>
 
             <!-- Pillar 04 -->
-            <section class="dossier-section" id="leadership">
+            <section class="dossier-section" id="leadership" data-reveal data-aos="fade-up" data-aos-delay="400">
                 <div class="dossier-row dossier-row--reverse" data-reveal>
                     <div class="dossier-row__media">
                         <figure class="editorial-media-frame">
@@ -297,8 +299,8 @@
                     </div>
                     <div>
                         <span class="eyebrow">Pillar 04</span>
-                        <h2 class="section-heading" style="font-size:clamp(1.9rem,3vw,2.6rem);">Leadership and Accountability</h2>
-                        <p class="lead-text" style="margin-bottom:16px;">
+                        <h2 class="section-heading">Leadership and Accountability</h2>
+                        <p class="lead-text lead-text--mb16">
                             Responsible leadership demands ethical stewardship, openness to citizen scrutiny, and active inclusion of women and youth in decision-making forums.
                         </p>
                         <ul class="dossier-list">
@@ -311,7 +313,7 @@
             </section>
 
             <!-- Pillar 05 -->
-            <section class="dossier-section" id="community-development">
+            <section class="dossier-section" id="community-development" data-reveal data-aos="fade-up" data-aos-delay="500">
                 <div class="dossier-row" data-reveal>
                     <div class="dossier-row__media">
                         <figure class="editorial-media-frame">
@@ -329,8 +331,8 @@
                     </div>
                     <div>
                         <span class="eyebrow">Pillar 05</span>
-                        <h2 class="section-heading" style="font-size:clamp(1.9rem,3vw,2.6rem);">Community Development</h2>
-                        <p class="lead-text" style="margin-bottom:16px;">
+                        <h2 class="section-heading">Community Development</h2>
+                        <p class="lead-text lead-text--mb16">
                             Acting as a positive agent of socialisation, GIGRAD supports grassroots resilience by linking educational access, women’s empowerment, and inclusive community action.
                         </p>
                         <ul class="dossier-list">
@@ -343,7 +345,7 @@
             </section>
 
             <!-- Pillar 06 -->
-            <section class="dossier-section" id="policy-advocacy">
+            <section class="dossier-section" id="policy-advocacy" data-reveal data-aos="fade-up" data-aos-delay="600">
                 <div class="dossier-row dossier-row--reverse" data-reveal>
                     <div class="dossier-row__media">
                         <figure class="editorial-media-frame">
@@ -361,8 +363,8 @@
                     </div>
                     <div>
                         <span class="eyebrow">Pillar 06</span>
-                        <h2 class="section-heading" style="font-size:clamp(1.9rem,3vw,2.6rem);">Public Policy Advocacy</h2>
-                        <p class="lead-text" style="margin-bottom:16px;">
+                        <h2 class="section-heading">Public Policy Advocacy</h2>
+                        <p class="lead-text lead-text--mb16">
                             GIGRAD facilitates knowledge exchange among public agencies, educators, and civil society to translate grassroots realities into constructive policy recommendations.
                         </p>
                         <ul class="dossier-list">
@@ -370,9 +372,6 @@
                             <li>Advocating public-sector best practices on gender responsiveness and disability inclusion.</li>
                             <li>Convening multi-stakeholder forums that bridge citizen perspectives and institutional policy.</li>
                         </ul>
-                        <div style="margin-top:26px;">
-                            <a href="get-involved.html#partner" class="btn btn--primary">Collaborate on Policy Dialogue</a>
-                        </div>
                     </div>
                 </div>
             </section>
@@ -403,7 +402,6 @@
                         <li><a href="about.html#legal-status">Legal Status</a></li>
                         <li><a href="programmes.html">Our Programmes</a></li>
                         <li><a href="news.html">News &amp; Insights</a></li>
-                        <li><a href="get-involved.html">Get Involved</a></li>
                         <li><a href="contact.html">Contact</a></li>
                     </ul>
                 </div>
@@ -422,12 +420,12 @@
                     <h2 class="footer-heading">Secretariat &amp; Dispatches</h2>
                     <ul class="footer-contact-list">
                         <li><strong>Address:</strong> 179, Igbosere Road, Lagos, Nigeria</li>
-                        <li><strong>Email:</strong> <a href="mailto:info@gigrad.org" style="text-decoration:underline;">info@gigrad.org</a></li>
+                        <li><strong>Email:</strong> <a href="mailto:info@gigrad.org" class="footer-email-link">info@gigrad.org</a></li>
                         <li><strong>Web:</strong> www.gigrad.org</li>
                     </ul>
-                    <h3 class="footer-heading" style="margin-bottom:8px;">Institutional Briefings</h3>
+                    <h3 class="footer-heading footer-heading--tight">Institutional Briefings</h3>
                     <form class="newsletter-form" data-newsletter-form novalidate>
-                        <label for="focus-footer-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Email address</label>
+                        <label for="focus-footer-email" class="sr-only">Email address</label>
                         <input type="email" id="focus-footer-email" name="email" placeholder="Enter your email" required>
                         <button type="submit" class="btn btn--primary btn--sm">Subscribe</button>
                     </form>
@@ -446,5 +444,15 @@
     </footer>
 
     <script src="js/main.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-out-quad',
+            once: true,
+            offset: 100,
+            disable: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+        });
+    </script>
 </body>
 </html>

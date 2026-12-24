@@ -11,6 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -42,11 +43,12 @@
                     <li class="nav-item"><a href="focus-areas.html" class="nav-link">Our Focus Areas</a></li>
                     <li class="nav-item"><a href="programmes.html" class="nav-link">Our Programmes</a></li>
                     <li class="nav-item"><a href="news.html" class="nav-link">News &amp; Insights</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
                     <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
                 </ul>
             </nav>
             <div class="nav-actions">
-                <a href="get-involved.html" class="btn btn--primary btn--sm">Get Involved</a>
+                <a href="webmail/" class="btn btn--primary btn--sm">Involved</a>
                 <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
                     <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
                 </button>
@@ -70,17 +72,18 @@
                     <li><div class="mobile-nav-row"><a href="focus-areas.html" class="mobile-nav-link">Our Focus Areas</a></div></li>
                     <li><div class="mobile-nav-row"><a href="programmes.html" class="mobile-nav-link">Our Programmes</a></div></li>
                     <li><div class="mobile-nav-row"><a href="news.html" class="mobile-nav-link">News &amp; Insights</a></div></li>
+                    <li><div class="mobile-nav-row"><a href="gallery.html" class="mobile-nav-link">Gallery</a></div></li>
                     <li><div class="mobile-nav-row"><a href="contact.html" class="mobile-nav-link">Contact</a></div></li>
                 </ul>
             </div>
             <div class="mobile-drawer__foot">
-                <a href="get-involved.html" class="btn btn--primary" style="width:100%;">Get Involved</a>
+                <p class="mobile-drawer__meta">179, Igbosere Road, Lagos, Nigeria &middot; info@gigrad.org</p>
             </div>
         </div>
     </div>
 
     <main id="main-content">
-        <section class="page-masthead">
+        <section class="page-masthead" data-aos="fade-down">
             <div class="container page-masthead__inner">
                 <div>
                     <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -96,7 +99,7 @@
             </div>
         </section>
 
-        <section class="section">
+        <section class="section" data-aos="fade-up">
             <div class="container container--narrow legal-prose">
                 <h2>1. Institutional Commitment</h2>
                 <p>
@@ -118,7 +121,7 @@
 
                 <h2>5. Contact Regarding Your Data</h2>
                 <p>
-                    To request correction or removal of correspondence records, please contact the GIGRAD Secretariat at <a href="mailto:info@gigrad.org" style="color:var(--accent-primary);text-decoration:underline;">info@gigrad.org</a> or write to 179, Igbosere Road, Lagos, Nigeria.
+                    To request correction or removal of correspondence records, please contact the GIGRAD Secretariat at <a href="mailto:info@gigrad.org" class="footer-email-accent">info@gigrad.org</a> or write to 179, Igbosere Road, Lagos, Nigeria.
                 </p>
             </div>
         </section>
@@ -126,7 +129,7 @@
 
     <footer class="site-footer">
         <div class="container">
-            <div class="site-footer__bottom" style="border-top:none;padding:32px 0;">
+            <div class="site-footer__bottom footer-bottom--plain">
                 <p>&copy; <span data-year>2026</span> Global Initiative on Gender Responsiveness and Development (GIGRAD). All rights reserved.</p>
                 <div class="site-footer__legal-links">
                     <a href="index.html">Home</a>
@@ -139,5 +142,15 @@
     </footer>
 
     <script src="js/main.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-out-quad',
+            once: true,
+            offset: 100,
+            disable: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+        });
+    </script>
 </body>
 </html>

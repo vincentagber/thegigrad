@@ -59,30 +59,66 @@
         }
     });
 
-    /* ---------- 3. Mobile Institutional Navigation Drawer ---------- */
-    const navToggle = document.getElementById('nav-toggle');
-    const mobileDrawer = document.getElementById('mobile-drawer');
-    const drawerClose = document.getElementById('mobile-drawer-close');
-    const drawerBackdrop = document.getElementById('mobile-drawer-backdrop');
+/* ---------- 3. Mobile Institutional Navigation Drawer ---------- */
+const navToggle = document.getElementById('nav-toggle');
+const mobileDrawer = document.getElementById('mobile-drawer');
+const drawerClose = document.getElementById('mobile-drawer-close');
+const drawerBackdrop = document.getElementById('mobile-drawer-backdrop');
 
-    function openMobileDrawer() {
-        if (!mobileDrawer || !navToggle) return;
-        mobileDrawer.classList.add('is-open');
-        mobileDrawer.setAttribute('aria-hidden', 'false');
-        navToggle.setAttribute('aria-expanded', 'true');
-        document.body.classList.add('menu-open');
-        if (drawerClose) drawerClose.focus();
-    }
+/* Focus trap helpers */
+const focusableSelector = 'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])';
+function getFocusables(container) {
+    return Array.from(container.querySelectorAll(focusableSelector)).filter((el) => !el.hasAttribute('disabled') && el.offsetParent !== null);
+}
+function trapFocus(container) {
+    const focusables = getFocusables(container);
+    if (!focusables.length) return;
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+    const handler = (e) => {
+        if (e.key !== 'Tab') return;
+        if (e.shiftKey) {
+            if (document.activeElement === first) {
+                e.preventDefault();
+                last.focus();
+            }
+        } else {
+            if (document.activeElement === last) {
+                e.preventDefault();
+                first.focus();
+            }
+        }
+    };
+    container.addEventListener('keydown', handler);
+    return handler;
+}
+function untrapFocus(container, handler) {
+    if (handler) container.removeEventListener('keydown', handler);
+}
 
-    function closeMobileDrawer(restoreFocus = true) {
-        if (!mobileDrawer || !navToggle) return;
-        if (!mobileDrawer.classList.contains('is-open')) return;
-        mobileDrawer.classList.remove('is-open');
-        mobileDrawer.setAttribute('aria-hidden', 'true');
-        navToggle.setAttribute('aria-expanded', 'false');
-        document.body.classList.remove('menu-open');
-        if (restoreFocus) navToggle.focus();
-    }
+let drawerFocusHandler = null;
+
+function openMobileDrawer() {
+    if (!mobileDrawer || !navToggle) return;
+    mobileDrawer.classList.add('is-open');
+    mobileDrawer.setAttribute('aria-hidden', 'false');
+    navToggle.setAttribute('aria-expanded', 'true');
+    document.body.classList.add('menu-open');
+    if (drawerClose) drawerClose.focus();
+    drawerFocusHandler = trapFocus(mobileDrawer);
+}
+
+function closeMobileDrawer(restoreFocus = true) {
+    if (!mobileDrawer || !navToggle) return;
+    if (!mobileDrawer.classList.contains('is-open')) return;
+    mobileDrawer.classList.remove('is-open');
+    mobileDrawer.setAttribute('aria-hidden', 'true');
+    navToggle.setAttribute('aria-expanded', 'false');
+    document.body.classList.remove('menu-open');
+    untrapFocus(mobileDrawer, drawerFocusHandler);
+    drawerFocusHandler = null;
+    if (restoreFocus) navToggle.focus();
+}
 
     if (navToggle) {
         navToggle.addEventListener('click', () => {
@@ -335,7 +371,7 @@
             webpLg: 'images/opt/gigrad-gallery-17-lg.webp',
             jpg: 'images/gigrad-gallery-17.jpg',
             category: 'civic',
-            categoryLabel: 'Civic Education',
+            categoryLabel: 'Civic & Electoral Education',
             title: 'Students at Voters’ Rights & Civic Education Symposium',
             caption: 'Senior secondary school students participating in GIGRAD’s Voters’ Rights and Education Symposium in partnership with LASIEC.'
         },
@@ -344,7 +380,7 @@
             webpLg: 'images/opt/gigrad-gallery-18-lg.webp',
             jpg: 'images/gigrad-gallery-18.jpg',
             category: 'civic',
-            categoryLabel: 'Civic Education',
+            categoryLabel: 'Civic & Electoral Education',
             title: 'Plenary Session — Civic Rights & Democratic Participation',
             caption: 'Plenary address educating young citizens on their constitutional rights to vote and be voted for.'
         },
@@ -362,7 +398,7 @@
             webpLg: 'images/opt/gigrad-gallery-19-lg.webp',
             jpg: 'images/gigrad-gallery-19.jpg',
             category: 'civic',
-            categoryLabel: 'Civic Education',
+            categoryLabel: 'Civic & Electoral Education',
             title: 'Citizen Voter Registration & Electoral Awareness',
             caption: 'Citizens demonstrating active electoral readiness and informed democratic participation.'
         },
@@ -398,7 +434,7 @@
             webpLg: 'images/opt/gigrad-gallery-20-lg.webp',
             jpg: 'images/gigrad-gallery-20.jpg',
             category: 'civic',
-            categoryLabel: 'Civic Education',
+            categoryLabel: 'Civic & Electoral Education',
             title: 'Youth Leadership & Good Governance Auditorium Forum',
             caption: 'Young women and men engaged in stakeholder knowledge exchange on democratic institutions.'
         },
@@ -416,7 +452,7 @@
             webpLg: 'images/opt/gigrad-gallery-22-lg.webp',
             jpg: 'images/gigrad-gallery-22.jpg',
             category: 'civic',
-            categoryLabel: 'Civic Education',
+            categoryLabel: 'Civic & Electoral Education',
             title: 'Public Town-Hall & Citizen Voice Forum',
             caption: 'Citizens participating actively in open dialogue on accountability and public governance.'
         },
@@ -461,13 +497,14 @@
             visibleItems.forEach((photo, idx) => {
                 const card = document.createElement('article');
                 card.className = 'archive-item';
+                card.setAttribute('data-reveal', '');
                 card.tabIndex = 0;
                 card.setAttribute('role', 'button');
                 card.setAttribute('aria-label', `Inspect photograph: ${photo.title}`);
                 card.innerHTML = `
                     <div class="archive-item__img-wrap">
                         <picture>
-                            <source type="image/webp" srcset="${photo.webpSm} 800w, ${photo.webpLg} 1600w" sizes="(max-width: 640px) 100vw, (max-width: 960px) 50vw, 33vw">
+                            ${photo.webpSm && photo.webpLg ? `<source type="image/webp" srcset="${photo.webpSm} 800w, ${photo.webpLg} 1600w" sizes="(max-width: 640px) 100vw, (max-width: 960px) 50vw, 33vw">` : ''}
                             <img src="${photo.jpg}" alt="${photo.title}" loading="lazy" width="800" height="600">
                         </picture>
                     </div>
@@ -498,6 +535,8 @@
             if (lbCounter) lbCounter.textContent = `Photograph ${currentLightboxIdx + 1} of ${visibleItems.length}`;
         }
 
+        let lightboxFocusHandler = null;
+
         function openLightbox(idx, triggerEl) {
             if (!lightbox) return;
             lastFocusedTrigger = triggerEl || document.activeElement;
@@ -507,6 +546,7 @@
             lightbox.setAttribute('aria-hidden', 'false');
             document.body.classList.add('modal-open');
             if (lbClose) lbClose.focus();
+            lightboxFocusHandler = trapFocus(lightbox);
         }
 
         function closeLightbox() {
@@ -514,6 +554,8 @@
             lightbox.classList.remove('is-open');
             lightbox.setAttribute('aria-hidden', 'true');
             document.body.classList.remove('modal-open');
+            untrapFocus(lightbox, lightboxFocusHandler);
+            lightboxFocusHandler = null;
             if (lastFocusedTrigger && typeof lastFocusedTrigger.focus === 'function') {
                 lastFocusedTrigger.focus();
             }
@@ -735,4 +777,46 @@
             revealTargets.forEach((el) => revealObserver.observe(el));
         }
     }
+
+    /* ---------- Scroll Progress Indicator ---------- */
+    const progressBar = document.createElement('div');
+    progressBar.className = 'scroll-progress';
+    document.body.appendChild(progressBar);
+
+    function updateScrollProgress() {
+        const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrolled = height ? (winScroll / height) * 100 : 0;
+        progressBar.style.width = `${scrolled}%`;
+    }
+    window.addEventListener('scroll', updateScrollProgress, { passive: true });
+    updateScrollProgress();
+
+    /* ---------- Back to Top ---------- */
+    const backToTop = document.createElement('button');
+    backToTop.className = 'back-to-top';
+    backToTop.setAttribute('aria-label', 'Back to top');
+    backToTop.innerHTML = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 4L10 16M10 16L6 12M10 16L14 12"/></svg>';
+    document.body.appendChild(backToTop);
+
+    let scrollTicking = false;
+    function updateBackToTopVisibility() {
+        const y = window.scrollY;
+        if (y > 300) {
+            backToTop.classList.add('is-visible');
+        } else {
+            backToTop.classList.remove('is-visible');
+        }
+        scrollTicking = false;
+    }
+    window.addEventListener('scroll', () => {
+        if (!scrollTicking) {
+            window.requestAnimationFrame(updateBackToTopVisibility);
+            scrollTicking = true;
+        }
+    }, { passive: true });
+
+    backToTop.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
 })();
