@@ -2019,6 +2019,14 @@ h1, h2, h3, h4, .serif-display {
     flex-direction: column;
 }
 
+.founder-card--featured {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(220px, 0.78fr) minmax(0, 1.22fr);
+    border-top: 3px solid var(--forest-800);
+    box-shadow: var(--shadow-subtle);
+}
+
 .founder-card__portrait {
     aspect-ratio: 4 / 4.3;
     background:
@@ -2033,12 +2041,37 @@ h1, h2, h3, h4, .serif-display {
     overflow: hidden;
 }
 
+.founder-card__portrait--photo {
+    padding: 0;
+    border-bottom: 2px solid var(--forest-800);
+}
+
+.founder-card--featured .founder-card__portrait--photo {
+    height: 100%;
+    border-bottom: none;
+    border-right: 2px solid var(--forest-800);
+}
+
+.founder-card__portrait--photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 15%;
+    display: block;
+}
+
 .founder-card__portrait::before {
     content: '';
     position: absolute;
     inset: 14px;
     border: 1px solid rgba(182, 154, 101, 0.24);
     pointer-events: none;
+    z-index: 1;
+}
+
+.founder-card__portrait--photo::before {
+    inset: 10px;
+    border-color: rgba(248, 246, 241, 0.35);
 }
 
 .founder-card__monogram {
@@ -3501,8 +3534,15 @@ h1, h2, h3, h4, .serif-display {
 
     /* Grids & cards that need single-column collapse */
     .gallery-pair,
-    .focus-card--full {
+    .focus-card--full,
+    .founder-card--featured {
         grid-template-columns: 1fr;
+    }
+
+    .founder-card__portrait--photo {
+        border-right: none;
+        border-bottom: 2px solid var(--forest-800);
+        max-height: 380px;
     }
 
     .editorial-media-frame__caption {

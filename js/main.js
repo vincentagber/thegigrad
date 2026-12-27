@@ -729,10 +729,10 @@ function closeMobileDrawer(restoreFocus = true) {
                     submitBtn.disabled = false;
                     submitBtn.innerHTML = originalLabel;
                 }
-                const mailtoHref = `mailto:info@gigrad.org?subject=${encodeURIComponent('[GIGRAD Website] ' + subjectVal)}&body=${encodeURIComponent('From: ' + senderName + '\n\n' + messageVal)}`;
+                const mailtoHref = `mailto:info@thegigrad.com?subject=${encodeURIComponent('[GIGRAD Website] ' + subjectVal)}&body=${encodeURIComponent('From: ' + senderName + '\n\n' + messageVal)}`;
                 if (statusBox) {
                     statusBox.className = 'form-status form-status--success is-visible';
-                    statusBox.innerHTML = `<strong>Thank you${senderName ? ', ' + senderName.replace(/[<>&"]/g, '') : ''}.</strong> Your correspondence has been recorded for the GIGRAD Secretariat. For urgent institutional matters, you may also <a href="${mailtoHref}" style="text-decoration:underline;font-weight:600;">dispatch directly via email to info@gigrad.org</a>.`;
+                    statusBox.innerHTML = `<strong>Thank you${senderName ? ', ' + senderName.replace(/[<>&"]/g, '') : ''}.</strong> Your correspondence has been recorded for the GIGRAD Secretariat. For urgent institutional matters, you may also <a href="${mailtoHref}" style="text-decoration:underline;font-weight:600;">dispatch directly via email to info@thegigrad.com</a>.`;
                 }
                 form.reset();
             }, 650);
